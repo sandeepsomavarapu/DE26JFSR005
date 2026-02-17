@@ -1,0 +1,167 @@
+
+Lanaguage:
+============
+	communication 
+	telugu,hindi,tamil,kannada,...
+
+Programming Lanaguage:
+=====================
+
+software-->its collection of programs
+program-->set of instructions
+
+	communication with machine
+
+	c,c++,java,python,.net,go...
+
+POP 		OOP
+C		Java -->1996  jdk 1.0
+
+			      jdk 25 LTS
+
+	Sun micro system (oracle coporation)
+		james gosling
+
+	
+	platform independent
+	garbage collection
+	
+Execution Flow Java:
+====================
+
+			Java
+	
+	JSE			JEE 				JME
+corejava,swings,applets      servlets,jsp,spring		android
+
+1)desktop/standalone apps   notepad,++,antivirus,media,... installed
+
+2)web  apps			gmail,amazon,flipkart--->url
+
+3)mobile apps			android
+
+Webservices(REST)
+
+identifiers:
+===========
+	any name in java 
+	
+	it can be classname,variable,method,object,interface
+
+	a-z
+	A-Z
+	0-9
+	$
+	_
+		
+variables:
+=============
+	
+its a container
+
+	java is static typed PL			byte age=32;
+	python is dynamic typed PL		name="suresh"
+	javascript is dynamic typed PL		age=90
+					 long contact =9567856778
+
+	
+	datatype variablename=value;
+
+PDT 			NPDT
+8
+byte		1 byte		-128 to 127
+short		2 bytes		-32868 to 32767
+int		4 bytes		-2147483648 to 2147483647
+long		8 		- 2 power 64 to (2 power 64)-1  
+
+float		4 bytes		float value=98.34567899876545f;   5-6 decimal
+double		8 bytes		double value=98.34567899876545; 14-15 decimal	
+	
+char		2 bytes        char gender='m'
+boolean		1 bit          true,false
+
+
+
+	ASCII/UNICODE
+
+
+
+
+javac filename.java   .class  -->JVM  -->3 parts    CLSS     Memory areas   Execution engine
+java classname						methodarea/heap area/stack/pc register/NMS
+
+class,interface--->	PascalCase
+method,variable-->	camelCase
+constrants  --->        uppercase
+package name--->	lowercase	
+
+
+
+	local variable
+	global variable--instance/static 
+
+
+instance static variable/methods/block
+
+syntax
+	we will use static keyword to define static property
+	if there is no static keyword i.e instance/ non-static
+
+memory	when/where/how much
+	static variables will get memory only once at the time of class loading into JVM 
+	instance variables will get memory when the object is created
+
+	Welcome 
+	classname objname=new Classname();
+	Welcome wel=new Welcome();
+
+access
+	static properties can be accessed by using classname
+	instance properties can be accessed by using objname
+
+usage
+
+	for common properties like countryname,orgname,schoolname,statename... will go with static 
+	FOR UNIQUE properties like eid,pan,aadhar,contact... will go with instance
+
+
+
+public static void main(String[] args) {
+
+
+	}
+
+accessmodifier instance/static  return type methodname(params)
+{
+
+
+}
+
+
+def
+
+
+//concrete method
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
